@@ -1,0 +1,1 @@
+from Technician_analysis.training_recommender import generate_training_recommendations

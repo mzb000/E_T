@@ -1,0 +1,9 @@
+engine_model,engine_type,cylinders,displacement_liters,fuel_system,emission_standard,common_failure_area,critical_skill_area
+QSK60,Heavy Duty Diesel,16,60.2,High Pressure Common Rail,EU Stage V,Timing system wear,Timing Belt
+QSK50,Heavy Duty Diesel,16,50.3,Electronic Fuel Injection,EU Stage IV,Valve sealing failure,Valve Sealing
+ISX15,Heavy Duty Diesel,6,14.9,Common Rail Injection,EU Stage V,Injector timing drift,Fuel Injection
+ISB6.7,Medium Duty Diesel,6,6.7,Direct Injection,EU Stage IV,Air-fuel imbalance,Air Intake
+X15,Heavy Duty Diesel,6,14.9,High Pressure Injection,EU Stage V,Turbo over-fueling,Turbo System
+QSB4.5,Medium Duty Diesel,4,4.5,Direct Injection,EU Stage IIIA,EGR blockage,Emission System
+ISL9,Medium Duty Diesel,6,8.9,Common Rail Injection,EU Stage IV,Fuel pressure loss,Fuel Injection
+QSF3.8,Light Duty Diesel,4,3.8,Direct Injection,EU Stage IIIA,Air intake restriction,Air Intake
